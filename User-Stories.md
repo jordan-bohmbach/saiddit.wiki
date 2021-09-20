@@ -28,60 +28,57 @@ While on any page of the site:
     - I can log out of my account and be redirected to a page displaying my Dashboard.
       - So that I can easily log out to keep my information secure.
 
-## Dashboard + Portfolio
-### Create Portfolio and add stocks to it
-* As a logged in user, I want to be able to create a new portfolio and buy stocks in them
+## Sub gett-its
+### Create Sub gett-its
+* As a logged in user, I want to be able to create a new sub gett-it about a topic that i'm interested in
   * When i'm on the `/home` page
-    * I see a list of accounts that I can open
-      * So that I can easily open an account and see the account details
+    * I see a list of sub gett-its that other users have created
+      * So that I can easily create my own for a topic if it doesn't already exist
 
-### View (Read) your portfolio
-* As a logged in user, I want to be able to easily see my different portfolios and buy stocks in them
+### View (Read) your sub gett-it
+* As a logged in user, I want to be able to easily see my sub gett-it and posts that relate to them
   * When i'm on the `/home` page
-    * I see a list of my accounts and portfolios
-      * So that I can easily check an account and see the account details
+    * I see a list of sub gett-its that i am subscribed to or that I own
+      * So that I can easily browse through posts of topics that I am interested in
 
-### Update details about the portfolio or which stocks you own in it
-* As a logged in user, I want to be able to easily buy and sell stocks in any portfolio or update details such as Employer if the account is a 401k
+### Update details about the gett-it if you own in it
+* As a logged in user, I want to be able to easily update meta data about the sub gett-its that I have created
   * When i'm on the `/home` page
-    * I see a list of my accounts and portfolios
-      * So that I can easily check an account and see the account details
-### Delete a portfolio (if it's empty, if not empty you need to sell all the stock in it before you can delete it)
-* As a logged in user, I want to be able to delete my portfolio if it's empty
+    * I see a list of my sub gett-its
+      * So that I can easily see if there is a description or rule that should change and load a form to change it
+
+### Delete a sub gett-it and all associated posts
+* As a logged in user, I want to be able to delete my sub gett-it if i'm no longer interested in the topic
   * When i'm on the `/home` page
-    * I see a list of my portfolios
-      * So that I can easily delete an empty portfolio
-## Asset/Stock Detail
-* As either a logged in or unregistered user I can view company and stock details/history
-  * When i'm on the `/stocks/:ticker` page
-    * I see stock details and charts of past performance
-      * So that I can easily get more information about a company
-* As either a logged in user I can update a stock position
-  * When i'm on the `/stocks/:ticker` page
-    * I can buy or sell shares of that stock
-      * So that I can easily adjust my position in the stock
-## Watchlist
-* As either a logged in user I can create a list of stocks i'm interested in
+    * I see a list of my sub gett-its
+      * So that I can easily delete a sub gett-it that I don't use/want anymore
+
+## Posts
+* As a logged in user I can create a post on a sub gett-it that i'm interested in
+  * When i'm on the `/g/:topic` page
+    * I can fill out a new post form
+      * So that I can easily add a post to that topic
+
+* As either a logged in or unregistered user I can view Posts that have been made in sub gett-its
+  * When i'm on the `/g/:topic` page
+    * I see posts that relate to the sub gett-it that i'm looking at
+      * So that I can read about topics that i'm interested in
+
+* As a logged in user I can update a post that I have made
+  * When i'm on the `/g/:topic` page
+    * I can see posts that I have made with an edit button next to them
+      * So that I can easily adjust my post if I have changed my opinion
+
+* As a logged in user I can delete a post that I have made
+  * When i'm on the `/g/:topic` page
+    * I can see posts that I have made with an delete button next to them
+      * So that I can easily get rid of my post if I don't want it to be there anymore
+
+## Post Search
+* As either a logged in or unregistered user I can search for posts by keyword
   * When i'm on the `/home` page
-    * I can see a list of stocks that I'm tracking
-      * So that I can quickly add stocks that watchlist or build a new watchlist
-* As either a logged in user I can view stock lists i have created
-  * When i'm on the `/home` page
-    * I can view the lists of stocks
-      * So that I can see all of the companies that i'm interested in
-* As either a logged in user I can update/add/delete stocks to watchlists that I have created
-  * When i'm on the `/home` page
-    * I can modify my watchlists
-      * So that I can update my lists if i'm interested in a new company
-* As either a logged in user I can Delete watchlists
-  * When i'm on the `/home` page
-    * I can delete my watchlists
-      * So that I can get rid of lists that i'm no longer interested in
-## Asset/Stock Search
-* As either a logged in or unregistered user I can search for stock by state
-  * When i'm on the `/home` page
-    * I can search for a state
-      * So that I can find companies that are located by me that I want to invest in
+    * I can search through all the posts on the site and all the topics
+      * So that I can find posts and sub gett-its that are interesting to me
 
 ***Replace default README File***
 **User Story**
