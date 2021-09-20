@@ -74,6 +74,49 @@ While on any page of the site:
     * I can see posts that I have made with an delete button next to them
       * So that I can easily get rid of my post if I don't want it to be there anymore
 
+
+## Comments
+* As a logged in user I can create a comment on a post that i'm interested in
+  * When i'm on the `/g/:topic/posts/:postId` page
+    * I can fill out a new comment form
+      * So that I can easily comment on a post
+
+* As either a logged in or unregistered user I can view comments that have been made on all posts
+  * When i'm on the `/g/:topic/posts/:postId` page
+    * I see comments that relate to a post that i'm interested in 
+      * So that I can see what other users have to say about a topic
+
+* As a logged in user I can update a comment that I have made
+  * When i'm on the `/g/:topic/posts/:postId` page
+    * I can see comments that I have made with an edit button next to them
+      * So that I can easily adjust my comments if I have changed my opinion
+
+* As a logged in user I can delete a comment that I have made
+  * When i'm on the `/g/:topic/posts/:postId` page
+    * I can see comments that I have made with an delete button next to them
+      * So that I can easily get rid of my comment if I don't want it to be there anymore
+
+## Votes
+* As a logged in user I can vote on posts and comments that I have opinions about
+  * When i'm on the `/g/:topic/posts/:postId` page
+    * I can upvote or downvote a post or a comment on that post
+      * So that I can easily express my opinions about any information on the website
+
+* As either a logged in or unregistered user I can view a count of upvotes or downvotes on any content
+  * When i'm on the `/g/:topic/posts/:postId` page
+    * I see a running total of the amount of upvotes that content has received
+      * So that I can see the general popularity of content
+
+* As a logged in user I can update an upvote or downvote that I've made
+  * When i'm on the `/g/:topic/posts/:postId` page
+    * I can see my vote and change it up or down
+      * So that I can express myself if my opinion has changed
+
+* As a logged in user I can delete a an upvote or downvote that I've made
+  * When i'm on the `/g/:topic/posts/:postId` page
+    * I can see my vote and can remove it
+      * So that I can be neutral about content with neither an upvote nor a downvote
+
 ## Post Search
 * As either a logged in or unregistered user I can search for posts by keyword
   * When i'm on the `/home` page
