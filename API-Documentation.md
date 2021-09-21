@@ -4,10 +4,10 @@
 * `GET /api/logout`
 * `POST /api/signup`
 ## Gett-its
-* `GET api/subgettits` - Return a list of all sub gett-its
-* `POST api/subgettits` - Create a new sub gett-it
-* `PUT api/subgettits/:id` - Update a sub gett-it
-* `DELETE api/subgettits/:id` - Delete a sub gett-it
+* `GET api/subsaiddits` - Return a list of all sub gett-its
+* `POST api/subsaiddits` - Create a new sub gett-it
+* `PUT api/subsaiddits/:id` - Update a sub gett-it
+* `DELETE api/subsaiddits/:id` - Delete a sub gett-it
 ## Posts
 * `GET api/posts` - Return a list of all posts
 * `POST api/posts` - Create a new post
