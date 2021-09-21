@@ -1,1 +1,1 @@
-Wireframes go here
+![Home Image Not found](https://github.com/jordan-bohmbach/saiddit/blob/main/react-app/public/wireframes/':'.png)
