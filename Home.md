@@ -1,1 +1,1 @@
-Welcome to the gett-it wiki!
+Welcome to the saiddit wiki!
