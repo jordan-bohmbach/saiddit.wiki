@@ -4,5 +4,8 @@
 * `GET /api/logout`
 * `POST /api/signup`
 
-## Auth
+## Gett-its
+## Posts
 * `GET api/g` - Return a list of all sub gett-its
+## Comments
+## Votes
