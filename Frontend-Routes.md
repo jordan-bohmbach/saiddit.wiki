@@ -10,6 +10,10 @@
 ### This page displays the sign up form
   * GET /sign-up
 
-## /
-### This page displays the most popular posts page if the user is not logged in. Otherwise it displays a curated post feed
-  * GET /
+## /g/:gett-itName
+### This page displays the most popular posts of a specific topic
+  * GET /g/:gett-itName
+
+## /g/:gett-itName/posts/:postId
+### This page displays a specific post on a sub gett-it along with comments that are associate with it
+  * GET /g/:gett-itName/posts/:postId
