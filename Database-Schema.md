@@ -1,1 +1,1 @@
-![Schema Image Not Found](https://github.com/jordan-bohmbach/In-Your-Hood/blob/main/public/Saiddit.png)
+![Schema Image Not Found](https://github.com/jordan-bohmbach/saiddit/blob/main/react-app/public/saiddit_db_diagram.png)
