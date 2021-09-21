@@ -1,1 +1,1 @@
-Database schema goes here
+![Schema Image Not Found](https://github.com/jordan-bohmbach/In-Your-Hood/blob/main/wiki_images/db.png)
