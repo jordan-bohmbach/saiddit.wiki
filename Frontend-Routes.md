@@ -14,10 +14,10 @@
 ### This page displays information about the signed in user
   * GET /users/:userId
 
-## /g/:gett-itName
+## /s/:saidditName
 ### This page displays the most popular posts of a specific topic
-  * GET /g/:gett-itName
+  * GET /s/:saidditName
 
-## /g/:gett-itName/posts/:postId
-### This page displays a specific post on a sub gett-it along with comments that are associate with it
-  * GET /g/:gett-itName/posts/:postId
+## /s/:saidditName/posts/:postId
+### This page displays a specific post on a sub saiddit along with comments that are associate with it
+  * GET /g/:saidditName/posts/:postId
