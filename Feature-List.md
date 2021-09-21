@@ -3,11 +3,11 @@
 - Create User
 - View (Read) User Profile
 - Update User info
-# 2. Sub gett-its
-- Users can create sub gett-its with topics they are interested in
-- View a sub gett-it and associated information
-- Edit sub gett-it metadata
-- Delete a sub gett-it
+# 2. Subsaiddits
+- Users can create sub saiddits with topics they are interested in
+- View a sub saiddit and associated information
+- Edit sub saiddit metadata
+- Delete a subsaiddit
 # 3. Posts
 - Users can create a post
   * Users can upload an image associated with that post
