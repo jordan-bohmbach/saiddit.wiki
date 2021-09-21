@@ -50,8 +50,6 @@
            content: 'the comment itself goes here'
        }
    }
-
-
    errors: [
          "Unauthorized",
          "Incorrect username/password combination",
