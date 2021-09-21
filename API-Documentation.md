@@ -19,4 +19,7 @@
 * `PUT api/comments/:id` - Update a comment including with an upvote or downvote
 * `DELETE api/comments/:id` - Delete a comment
 ## Votes
-* `GET api/votes`
+* `GET api/votes` - Return a list of all votes
+* `POST api/votes` - Create a new vote
+* `PUT api/votes/:voteId` - Change your vote
+* `Delete api/votes:voteId` - Delete your vote
