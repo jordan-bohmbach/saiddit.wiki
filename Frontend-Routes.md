@@ -10,6 +10,10 @@
 ### This page displays the sign up form
   * GET /sign-up
 
+## /users/:userId
+### This page displays information about the signed in user
+  * GET /users/:userId
+
 ## /g/:gett-itName
 ### This page displays the most popular posts of a specific topic
   * GET /g/:gett-itName
