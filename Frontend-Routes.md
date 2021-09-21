@@ -20,4 +20,4 @@
 
 ## /s/:saidditName/posts/:postId
 ### This page displays a specific post on a sub saiddit along with comments that are associate with it
-  * GET /g/:saidditName/posts/:postId
+  * GET /s/:saidditName/posts/:postId
