@@ -3,24 +3,20 @@
 - Create User
 - View (Read) User Profile
 - Update User info
-# 2. Subsaiddits
-- Users can create sub saiddits with topics they are interested in
-- View a sub saiddit and associated information
-- Edit sub saiddit metadata
-- Delete a subsaiddit
-# 3. Posts
-- Users can create a post
-  * Users can upload an image associated with that post
-- Users can view posts
-- Users can search for posts
-- Users can edit posts they have made
-- Users can delete posts they have made
-# 4. Comments
-- Users can comment on posts
-- Users can edit their comments
-- Users can reply to other comments
-- Users can delete their comments
-# 5. Votes
-- Users can vote on posts (upvote or downvote)
-- Users can change their vote
-- Users can delete their vote and go back to being neutral
+# 2. Cohorts
+- Users can select what cohort they did
+- View list of all cohorts
+# 3. Companies
+- Users can create a company
+  * Users can upload an image of the company
+- Users can view companies and placed graduates
+- Users can search for companies by name
+- Users can edit companies they have made
+# 4. Placements
+- Users can create a new placement
+- Users can edit their own placement
+- Users can view a list of all placements
+# 5. Referrals (todo)
+- Users can create a new referral
+- Users can edit a referral
+- Users can view a list of given referrals
